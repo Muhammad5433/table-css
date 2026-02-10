@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+nav {
+    height: 60px;
+    background-color: #03071e;
+}
+
+.logo {
+    font-family: "Kaushan Script", cursive;
+    font-size: 40px;
+    color: green;
+    position: relative;
+    left: 90px;
+    top: 5px;
+}
+
+.mode_btn {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    position: absolute;
+    right: 90px;
+    top: 15px;
+    cursor: pointer;
+}
+
+div {
+    background-color: #242423;
+}
+
+th {
+    background-color: #30362f;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+}
+
+table, tr, td, th {
+    border: 1px solid gray;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 9px;
+    text-align: center;
+}
+
+caption {
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+td p {
+    font-weight: bold;
+    text-align: center;
+}
+
+footer {
+    color: gray;
+    text-align: center;
+    padding: 30px;
+    background-color: #03071e;
+}
